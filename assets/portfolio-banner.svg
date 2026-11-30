@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Abrir o portfólio interativo de Pedro Lucas Francisco">
+  <style>
+    text { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .edge { stroke: #F2B24C; stroke-opacity: .22; stroke-width: 1.2; fill: none; stroke-dasharray: 6 8; animation: flow 3s linear infinite; }
+    .node { fill: #F2B24C; animation: pulse 3.2s ease-in-out infinite; }
+    .b { animation-delay: .8s; } .c { animation-delay: 1.6s; } .d { animation-delay: 2.4s; }
+    @keyframes flow { to { stroke-dashoffset: -28; } }
+    @keyframes pulse { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .edge, .node { animation: none; } }
+  </style>
+  <rect width="1200" height="360" rx="20" fill="#08080A"/>
+  <path class="edge" d="M760 70 L860 150 L980 80 L1100 160 L1030 270 L900 250 L860 150 M980 80 L900 250 L780 300 M1100 160 L860 150 M760 70 L980 80"/>
+  <g>
+    <circle class="node" cx="760" cy="70" r="6"/>
+    <circle class="node b" cx="860" cy="150" r="9"/>
+    <circle class="node c" cx="980" cy="80" r="7"/>
+    <circle class="node d" cx="1100" cy="160" r="8"/>
+    <circle class="node b" cx="1030" cy="270" r="6"/>
+    <circle class="node" cx="900" cy="250" r="10"/>
+    <circle class="node c" cx="780" cy="300" r="5"/>
+  </g>
+  <text x="64" y="92" fill="#9A9CA5" font-size="22" letter-spacing="4">PORTFÓLIO INTERATIVO</text>
+  <text x="60" y="172" fill="#F5F6F8" font-size="66" font-weight="800">Pedro <tspan fill="#F2B24C">Lucas</tspan></text>
+  <text x="64" y="220" fill="#C9CBD1" font-size="26">IA e dados · Python · back-end</text>
+  <rect x="64" y="258" width="330" height="62" rx="31" fill="#F2B24C"/>
+  <text x="229" y="298" fill="#17130A" font-size="25" font-weight="700" text-anchor="middle">Abrir o portfólio →</text>
+</svg>

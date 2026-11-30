@@ -1,61 +1,64 @@
+<a href="https://plfrancisco.github.io/portfolio/">
+  <img src="assets/portfolio-banner.svg" alt="Abrir o portfólio interativo de Pedro Lucas Francisco" width="100%">
+</a>
+
 # Pedro Lucas Francisco
 
-Estudante de **Tecnologia em Sistemas Inteligentes** na FATEC Pompeia (3º semestre), com foco em IA, desenvolvimento de software e dados. Atualmente estagio no Laboratório de Solos da Fundação Shunji Nishimura. Antes de migrar pra tecnologia, passei alguns anos na indústria — foi lá que peguei gosto por entender como as coisas funcionam de verdade.
+**Desenvolvedor em formação com foco em Python, IA e dados. Aberto a estágio ou vaga júnior em back-end ou dados.**
 
-📌 **Aberto a oportunidades de estágio / vaga júnior** em desenvolvimento (Python/back-end) ou dados.
+<p>
+  <a href="https://plfrancisco.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-abrir-F2B24C?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/pedro-lucas-francisco"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:f.pedrolucas.2002@gmail.com"><img src="https://img.shields.io/badge/E--mail-escrever-0F766E?style=for-the-badge" alt="E-mail"></a>
+</p>
 
----
+- 🎓 Tecnologia em Sistemas Inteligentes, FATEC Pompeia (3º semestre)
+- 💼 Estagiário no Laboratório de Solos da Fundação Shunji Nishimura
+- 🚀 Inova Skill 2026: atuei como desenvolvedor do Síntegra Twin, pela Síntegra (Grupo Jacto)
+- 📍 Pompeia / SP
 
-### Stack
+## Projetos em destaque
 
-Python · pandas · NumPy · LangChain · LangGraph · LightGBM · FastAPI · PostgreSQL · Docker
+### 🪤 TrapSight
+**Visão computacional que diz quando trocar o refil de armadilhas adesivas**, a partir de um problema levantado com uma empresa real do setor.
 
-_As tecnologias específicas de cada projeto (React, TypeScript, Streamlit, etc.) estão descritas abaixo._
+**[Ver demo](https://trapsight-pi3.vercel.app)** · **[Ver código](https://github.com/plfrancisco/trapsight-pi3)** · A demo pede login; a conta de teste está no repositório.
 
----
+```mermaid
+flowchart LR
+    A[Foto da armadilha] --> B[U-Net segmenta a placa] --> C[% coberta por insetos] --> D[Status e previsão de troca]
+```
 
-### Projetos em destaque
+- U-Net (ResNet34) com Dice de **0,966**, contra 0,835 do baseline em OpenCV, em 450 imagens sintéticas de teste. A validação com fotos de campo ainda não foi feita.
+- Aplicativo instalável com histórico, previsão de saturação e contas por papel.
+- `Python` `PyTorch` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker`
 
-#### Síntegra Twin — digital twin com agentes de IA para previsão de demanda
-`Projeto corporativo · código privado` — desenvolvido em colaboração com a **Síntegra** (Grupo Jacto).
+### 🧠 Síntegra Twin
+**Pipeline multiagente com machine learning e IA generativa para previsão de demanda**, desenvolvido em colaboração com a Síntegra (Grupo Jacto). Projeto corporativo, com código privado.
 
-- **O que faz:** orquestra agentes de IA que geram previsões de demanda a partir do histórico de vendas.
-- **Stack:** LangGraph + LangChain com modelos Gemini, forecast em LightGBM, back-end FastAPI + Pydantic, ETL com pandas e SQLAlchemy sobre PostgreSQL, front-end React 19 (TanStack, Vite, Tailwind). Docker Compose.
+**[Ver o fluxo animado no portfólio](https://plfrancisco.github.io/portfolio/)**
 
-#### [ZelaMapa](https://github.com/plfrancisco/ZelaMapa) — plataforma GovTech de zeladoria urbana &nbsp;·&nbsp; [demo](https://zela-mapa.vercel.app)
-- **O que faz:** cidadãos reportam ocorrências no mapa; gestores despacham e equipes de campo acompanham as ordens de serviço em tempo real.
-- **Meu papel:** projeto solo, full-stack.
-- **Destaques técnicos:** atualização em tempo real via WebSockets, controle de acesso por papel (admin / motorista / cadastrador) e logs de auditoria.
-- **Stack:** FastAPI + WebSockets, MySQL, React + TypeScript + Vite + Tailwind, banco via Docker.
+```mermaid
+flowchart LR
+    S[Scout: dados de mercado] --> M[Modelo de ML]
+    K[Keeper: histórico operacional] --> M
+    M --> D[Director: IA generativa explica]
+```
 
-#### [TrapSight](https://github.com/plfrancisco/trapsight-pi3) — visão computacional para medir a saturação de armadilhas adesivas &nbsp;·&nbsp; [demo](https://trapsight-pi3.vercel.app)
-- **O que faz:** analisa a foto de uma armadilha adesiva, calcula quanto da superfície já está coberta por insetos e estima em quantos dias ela vai saturar, trocando a inspeção manual por um critério objetivo.
-- **Meu papel:** projeto integrador (Fatec), em desenvolvimento, feito a partir de um problema levantado com uma empresa real do setor.
-- **Destaques técnicos:** segmentação em 3 classes com U-Net (encoder ResNet34, transfer learning); dataset sintético primeiro, com avaliação separada em sintético e real; baseline clássico em OpenCV para comparação; projeção do dia de saturação por regressão.
-- **Stack:** Python · PyTorch · OpenCV · FastAPI · React · TypeScript · PostgreSQL · Docker.
+- Desenvolvimento e arquitetura do sistema.
+- O modelo calcula as previsões; a IA generativa explica os resultados, sem recalcular os números, para apoiar a decisão humana.
+- `LangGraph` `LangChain` `Gemini` `LightGBM` `FastAPI` `PostgreSQL` `React` `Docker`
 
-#### [Predição de doença cardíaca](https://github.com/plfrancisco/Pipeline_Heart_Failure) — pipeline de ciência de dados com API pública &nbsp;·&nbsp; [API](https://heart-failure-api-jred.onrender.com/docs)
-- **O que faz:** prevê a presença de doença cardíaca a partir de 11 dados clínicos de 918 pacientes e serve o modelo por uma API REST.
-- **Meu papel:** projeto final da disciplina Aplicação de Ciência de Dados (Fatec), em grupo de 3.
-- **Destaques técnicos:** três atributos novos, seleção por Rank e PCA, três modelos comparados por validação cruzada e Regressão Logística otimizada com `GridSearchCV` (89,7% de acurácia e 92,2% de recall em 184 pacientes de teste); o pré-processamento e o modelo ficam em um único `Pipeline`, que a API reaproveita.
-- **Stack:** Python · scikit-learn · pandas · FastAPI · Docker · Render.
+## Stack
 
-#### [Hospital Data Analytics](https://github.com/plfrancisco/hospital-data-analytics) — painel interativo de dados hospitalares
-- **O que faz:** dashboard que cobre 9 áreas de análise (volume de atendimentos, recursos, processos, geografia, perfil demográfico).
-- **Meu papel:** projeto solo — análise e visualização.
-- **Destaques técnicos:** instalação automática de dependências e execução com um comando (`streamlit run app_dashboard.py`); mapas com Folium.
-- **Stack:** Python · pandas · Streamlit · Plotly · Folium.
+| Área | Tecnologias |
+| --- | --- |
+| Back-end | Python, FastAPI, PostgreSQL, Docker |
+| Dados e ML | pandas, NumPy, scikit-learn, LightGBM, PyTorch |
+| IA generativa | LangChain, LangGraph |
+| Front-end | React, TypeScript |
 
----
+## De onde eu vim
 
-### De onde eu vim
+Comecei na indústria: na **Jacto**, com metrologia e usinagem, aprendi na prática o que significa precisão. Na **Abase**, em suporte técnico de redes, aprendi a resolver problemas sob pressão e a enxergar o sistema como um todo. Hoje levo isso para o software: entender o problema real antes de escrever código.
 
-Comecei no chão de fábrica: na **Jacto**, trabalhei com metrologia e usinagem, onde aprendi na prática o que significa precisão. Depois fui pra **Abase**, em suporte técnico de redes, resolvendo problema sob pressão e enxergando sistema como um todo. Essa bagagem ainda influencia como eu penso software hoje — gosto de entender o problema real antes de sair escrevendo código.
-
----
-
-### Contato
-
-- LinkedIn: [pedro-lucas-francisco](https://www.linkedin.com/in/pedro-lucas-francisco)
-- Email: f.pedrolucas.2002@gmail.com
-- Pompeia / SP

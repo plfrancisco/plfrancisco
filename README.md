@@ -1,64 +1,48 @@
-<a href="https://plfrancisco.github.io/portfolio/">
-  <img src="assets/portfolio-banner.svg" alt="Abrir o portfólio interativo de Pedro Lucas Francisco" width="100%">
-</a>
+<a href="https://plfrancisco.github.io/portfolio/"><img src="./assets/portfolio-banner.svg" width="100%" alt="Pedro Lucas Francisco. Abrir o portfólio interativo"></a>
 
-# Pedro Lucas Francisco
+<p align="center"><img src="./assets/typing.svg" width="100%" alt="Python, IA e dados. Em busca de estágio ou vaga júnior"></p>
 
-**Desenvolvedor em formação com foco em Python, IA e dados. Aberto a estágio ou vaga júnior em back-end ou dados.**
-
-<p>
-  <a href="https://plfrancisco.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-abrir-F2B24C?style=for-the-badge" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/pedro-lucas-francisco"><img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:f.pedrolucas.2002@gmail.com"><img src="https://img.shields.io/badge/E--mail-escrever-0F766E?style=for-the-badge" alt="E-mail"></a>
+<p align="center">
+  <a href="https://plfrancisco.github.io/portfolio/"><img src="./assets/btn-portfolio.svg" width="32%" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/pedro-lucas-francisco"><img src="./assets/btn-linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="mailto:f.pedrolucas.2002@gmail.com"><img src="./assets/btn-email.svg" width="32%" alt="E-mail"></a>
 </p>
 
-- 🎓 Tecnologia em Sistemas Inteligentes, FATEC Pompeia (3º semestre)
-- 💼 Estagiário no Laboratório de Solos da Fundação Shunji Nishimura
-- 🚀 Inova Skill 2026: atuei como desenvolvedor do Síntegra Twin, pela Síntegra (Grupo Jacto)
-- 📍 Pompeia / SP
+<img src="./assets/divider.svg" width="100%" alt="">
 
-## Projetos em destaque
+<img src="./assets/h-sobre.svg" width="100%" alt="Sobre mim">
 
-### 🪤 TrapSight
-**Visão computacional que diz quando trocar o refil de armadilhas adesivas**, a partir de um problema levantado com uma empresa real do setor.
+<p align="center"><img src="./assets/terminal.svg" width="100%" alt="Pedro Lucas Francisco, estudante de Sistemas Inteligentes na FATEC Pompeia. Foco em Python, IA e dados. Em busca de estágio ou vaga júnior."></p>
 
-**[Ver demo](https://trapsight-pi3.vercel.app)** · **[Ver código](https://github.com/plfrancisco/trapsight-pi3)** · A demo pede login; a conta de teste está no repositório.
+<p>No <b>Inova Skill 2026</b>, atuei como desenvolvedor do Síntegra Twin, pela Síntegra (Grupo Jacto). Antes da tecnologia, trabalhei com metrologia, usinagem e suporte de redes: dali vem o hábito de <b>entender o problema real antes de escrever código</b>.</p>
 
-```mermaid
-flowchart LR
-    A[Foto da armadilha] --> B[U-Net segmenta a placa] --> C[% coberta por insetos] --> D[Status e previsão de troca]
-```
+<img src="./assets/h-projetos.svg" width="100%" alt="Projetos">
 
-- U-Net (ResNet34) com Dice de **0,966**, contra 0,835 do baseline em OpenCV, em 450 imagens sintéticas de teste. A validação com fotos de campo ainda não foi feita.
-- Aplicativo instalável com histórico, previsão de saturação e contas por papel.
-- `Python` `PyTorch` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker`
+<p align="center">
+  <a href="https://github.com/plfrancisco/trapsight-pi3"><img src="./assets/card-trapsight.svg" width="49%" alt="TrapSight: visão computacional para armadilhas adesivas"></a>
+  <a href="https://plfrancisco.github.io/portfolio/#syntegra"><img src="./assets/card-sintegra.svg" width="49%" alt="Síntegra Twin: pipeline multiagente para previsão de demanda"></a>
+</p>
 
-### 🧠 Síntegra Twin
-**Pipeline multiagente com machine learning e IA generativa para previsão de demanda**, desenvolvido em colaboração com a Síntegra (Grupo Jacto). Projeto corporativo, com código privado.
+<p align="center">
+  <a href="https://plfrancisco.github.io/portfolio/"><img src="./assets/live-portfolio.svg" width="49%" alt="Abrir o portfólio"></a>
+  <a href="https://trapsight-pi3.vercel.app"><img src="./assets/live-trapsight.svg" width="49%" alt="Abrir a demo do TrapSight"></a>
+</p>
 
-**[Ver o fluxo animado no portfólio](https://plfrancisco.github.io/portfolio/)**
+<p align="center"><sub>TrapSight é um protótipo sem validação em campo; a demo pede login e a conta de teste está no repositório. O código do Síntegra Twin é privado.</sub></p>
 
-```mermaid
-flowchart LR
-    S[Scout: dados de mercado] --> M[Modelo de ML]
-    K[Keeper: histórico operacional] --> M
-    M --> D[Director: IA generativa explica]
-```
+<img src="./assets/h-stack.svg" width="100%" alt="Stack">
 
-- Desenvolvimento e arquitetura do sistema.
-- O modelo calcula as previsões; a IA generativa explica os resultados, sem recalcular os números, para apoiar a decisão humana.
-- `LangGraph` `LangChain` `Gemini` `LightGBM` `FastAPI` `PostgreSQL` `React` `Docker`
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Python, FastAPI, PostgreSQL, Docker, pandas, NumPy, LangChain, LangGraph, React, TypeScript, Git e GitHub"></p>
 
-## Stack
+<img src="./assets/h-trajetoria.svg" width="100%" alt="Trajetória e formação">
 
-| Área | Tecnologias |
-| --- | --- |
-| Back-end | Python, FastAPI, PostgreSQL, Docker |
-| Dados e ML | pandas, NumPy, scikit-learn, LightGBM, PyTorch |
-| IA generativa | LangChain, LangGraph |
-| Front-end | React, TypeScript |
+<p align="center"><img src="./assets/experiencia.svg" width="100%" alt="Experiência: Shunji Nishimura, Abase Telecom e Jacto Agrícola"></p>
+<p align="center"><img src="./assets/formacao.svg" width="100%" alt="Formação: FATEC Pompeia, SENAI e Via Certa"></p>
 
-## De onde eu vim
+<img src="./assets/h-snake.svg" width="100%" alt="Snake mode">
 
-Comecei na indústria: na **Jacto**, com metrologia e usinagem, aprendi na prática o que significa precisão. Na **Abase**, em suporte técnico de redes, aprendi a resolver problemas sob pressão e a enxergar o sistema como um todo. Hoje levo isso para o software: entender o problema real antes de escrever código.
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/plfrancisco/plfrancisco/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/plfrancisco/plfrancisco/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/plfrancisco/plfrancisco/output/github-snake-dark.svg" width="100%" alt="Cobrinha percorrendo o gráfico de contribuições">
+</picture>

@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="">
 <style>text{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif} .mono{font-family:'JetBrains Mono',Consolas,Menlo,monospace} .d{animation:g 2.4s ease-in-out infinite} @keyframes g{50%{opacity:.35}}</style>
-<path d="M0 12 H430 M470 12 H900" stroke="#F2B24C" stroke-opacity=".25"/><path class="d" d="M450 4 L458 12 L450 20 L442 12 Z" fill="#F2B24C"/>
+<path d="M0 12 H430 M470 12 H900" stroke="#4DA8FF" stroke-opacity=".25"/><path class="d" d="M450 4 L458 12 L450 20 L442 12 Z" fill="#4DA8FF"/>
 </svg>

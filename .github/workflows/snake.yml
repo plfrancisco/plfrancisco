@@ -18,8 +18,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?color_snake=#F2B24C&color_dots=#161b22,#4a3714,#8a6420,#c98f2f,#ffce7a
+            dist/github-snake.svg?color_snake=#0A5BD3&color_dots=#ebedf0,#b6d9ff,#6cb2ff,#2f86e8,#1b4fb0
+            dist/github-snake-dark.svg?color_snake=#4DA8FF&color_dots=#161b22,#0E2A5C,#1B4FB0,#2F86E8,#8FD0FF
 
       - name: Publicar na branch output
         env:
